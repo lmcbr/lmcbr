@@ -12,7 +12,7 @@
 ## 🏆 Certificações AWS
 
 <p align="left">
-  <img src="./aws-certified-cloud-practitioner.png" width="150">
+  <img src="./aws-certified-cloud-practitioner.png" width="108">
 </p>
 
 
