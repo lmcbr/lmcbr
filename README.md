@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**lmcbr/lmcbr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <img src="https://skillicons.dev/icons?i=aws,python,linux,docker,git,github" />
+</p>
 
-Here are some ideas to get you started:
+**Big Data:** Apache Spark, Hadoop, Hive, HBase
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**AWS:** S3, Glue, EMR, Lambda, IAM, Step Functions
+
+**Banco de dados:** SQL, PostgreSQL
+
+
+## 🏆 Certificações AWS
+
+<p align="center">
+  <img src="./images/aws-cloud-practitioner.png" width="150">
+</p>
+
+
+### 📂 Projetos
+
+- Projetos de Engenharia de Dados
+- Pipelines ETL com AWS Glue
+- Processamento de dados com PySpark
+- Integração de dados utilizando AWS
+
+### 📫 Contato
+
+- LinkedIn: [Meu LinkedIn]https://www.linkedin.com/in/lucianac3/
+- GitHub: [Meus projetos](SEU_LINK)
