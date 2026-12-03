@@ -1,12 +1,12 @@
 
-  <img src="https://skillicons.dev/icons?i=aws,python,linux,docker,git,github" />
+  <img src="https://skillicons.dev/icons?i=aws,python,linux,git,github" />
 </p>
 
 **Big Data:** Apache Spark, Hadoop, Hive, HBase
 
 **AWS:** S3, Glue, EMR, Lambda, IAM, Step Functions
 
-**Banco de dados:** SQL, PostgreSQL
+**Banco de dados:** SQL Server, Oracle
 
 
 ## 🏆 Certificações AWS
